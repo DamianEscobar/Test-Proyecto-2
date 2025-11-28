@@ -274,7 +274,7 @@ export default function RetroalimentacionIAApp() {
                             <span>📖</span>
                             Justificación
                           </h4>
-                          <p className="text-blue-100/90 leading-relaxed">
+                          <p className="text-gray-100 leading-relaxed">
                             {q.justification}
                           </p>
                         </div>
